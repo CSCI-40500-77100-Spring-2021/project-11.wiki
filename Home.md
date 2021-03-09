@@ -2,5 +2,5 @@
 
 **Personas.**
 
-Persona 1: [Dave, A Middle School Student]()
+Persona 1: [Dave, A Middle School Student](https://github.com/CSCI-40500-77100-Spring-2021/project-11.wiki.git)
 
