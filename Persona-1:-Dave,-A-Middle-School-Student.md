@@ -16,3 +16,9 @@ As part of this, his friends should share their after-school activity schedules 
 
 Dave sends out text messages to all his friends who are interested in joining the game and informs them about his decisions on the hours. Most of them agreed to play just 2 hours, others are intending to play more than that until they are tired. For those who play longer than 2hours, Dave decides to let them choose when to stop.
 
+
+**User stories:	:family_man_woman_girl_boy:**
+1. As a user’s parent, I want to be able to set a time limit on the device using my phone so that I do not have to worry about my kid playing video games for too long. 
+
+2, As a player, I want to be able to connect to my headphones to avoid making noise for others. 
+
