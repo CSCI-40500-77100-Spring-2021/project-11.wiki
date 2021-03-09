@@ -20,5 +20,5 @@ Dave sends out text messages to all his friends who are interested in joining th
 **User stories:	:family_man_woman_girl_boy:**
 1. As a user’s parent, I want to be able to set a time limit on the device using my phone so that I do not have to worry about my kid playing video games for too long. 
 
-2, As a player, I want to be able to connect to my headphones to avoid making noise for others. 
+2. As a player, I want to be able to connect to my headphones to avoid making noise for others. 
 
