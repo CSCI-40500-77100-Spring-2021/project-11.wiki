@@ -1,4 +1,4 @@
-### # Persona
+### Persona
 Rebecca is 39 years old from China. She planned to work as a programmer so she took her Associate and  Bachelor’s degree in Information System Technology and now is participating her master’s degree in Computer science. 
 Due to the pandemic, classes are taught online. Likewise, outdoor activities reduce. So Rebecca stays at home most of the time. She thinks that she should balance her life, beside study she should has her own recreation. She would like to know how game works. If she plays the game then she will has idea how to build her game programming code as well. So Rebecca starts playing Unopen. 
 
