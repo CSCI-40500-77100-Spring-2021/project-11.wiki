@@ -12,4 +12,7 @@ using Oculus for playing video games
 Playing video game
 Dave is a middle school student in Churchill. He decided to arrange a gaming activity with his classmates every friday night from 8 pm -9 pm. 
 
-As part of this, his friends should share their after-school activity schedules in a shared google document, collecting everyone’s free time slots when everyone returns home. 
+As part of this, his friends should share their after-school activity schedules in a shared google document, collecting everyone’s free time slots when everyone returns home. He noticed that not everyone wants to play video games for exactly one hour. Most of them want to play longer since it’s Friday night. He then asks his friends to also put down the hours they want to spend on games. He needs to be able to take care of everyone’s needs by showing up on their gaming events but also makes sure they don’t spend too much time on VR. 
+
+Dave sends out text messages to all his friends who are interested in joining the game and informs them about his decisions on the hours. Most of them agreed to play just 2 hours, others are intending to play more than that until they are tired. For those who play longer than 2hours, Dave decides to let them choose when to stop.
+
