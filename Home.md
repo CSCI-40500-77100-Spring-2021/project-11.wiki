@@ -4,3 +4,4 @@
 
 Persona 1: [Dave, A Middle School Student :raising_hand_man:](https://github.com/CSCI-40500-77100-Spring-2021/project-11.wiki.git)
 
+Persona 1: [Rebecca, A College Student :raising_hand_man:](https://github.com/CSCI-40500-77100-Spring-2021/project-11.wiki.git)
