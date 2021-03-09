@@ -16,6 +16,6 @@ For the user, if the card on hand matches the card on the discard pile, the user
 
 
 ### User stories
-As a student, I want to play game so that learn game programming;
-As a student, I want to play game during the pandemic so that I have my own recreation;
-As a student, I want to play game so that I know how the logic flows. 
+1. As a student, I want to play game so that learn game programming;
+2. As a student, I want to play game during the pandemic so that I have my own recreation;
+3. As a student, I want to play game so that I know how the logic flows. 
