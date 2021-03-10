@@ -22,3 +22,4 @@ Mike decides to play a few games of UNOpen. He doesn't have anyone in mind to pl
 #### User stories
 1. As a user, I want to be able to choose my own Username, and be able to create a new room myself, or join an already created room, provided I have the Room ID for that room.
 2. As a user and a parent, I want my children to also be able to choose their own Usernames, as well as only allowing them (and anyone else I choose) into a room that I’ve created, after they’ve entered the Room ID that I provide to them.
+3. As a user, I want to be able to join a room and play with random people if I don't have anyone specific to play with.
