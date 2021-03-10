@@ -22,3 +22,5 @@ Dave sends out text messages to all his friends who are interested in joining th
 
 2. As a player, I want to be able to connect to my headphones to avoid making noise for others. 
 
+3. As a player, I want to be able to communicate with my teammates via text.
+
