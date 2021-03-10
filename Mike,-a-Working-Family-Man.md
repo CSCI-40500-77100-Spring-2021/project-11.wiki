@@ -15,9 +15,9 @@ Mike opens his web browser and travels to the UNOpen main webpage, where he then
 ###### Scenario 2
 Mike is on a long flight to Europe in order to close on a big sale to an important corporate customer. He is unable to get some sleep in an uncomfortable plane seat, so he is looking for something to entertain himself with for a few hours.<br>
 <br>
-Mike tries the plane's entertainment system. It is old and anything remotely entertaining is behind a paywall. He takes out his laptop and connects to the plane wifi. He checks his internet speed and finds that it is very slow. There is a paid option but, it is extremely overpriced and not worth it to pay for a few hours. He needs to find something to do that will provide a few hours of entertainment and will not need too much bandwidth.<br>
+Mike tries the plane's entertainment system. It is old, barely functional and anything remotely entertaining is behind a paywall. He takes out his laptop and connects to the plane wifi. He checks his internet speed and finds that it is very slow. There is a paid option but, it is extremely overpriced and not worth it to pay for a few hours. He needs to find something to do that will provide a few hours of entertainment and will not need too much bandwidth.<br>
 <br>
-Mike decides to play a few games of UNOpen. He doesn't have anyone in mind to play with, so he decides to join a random room. He is put in a game with a few other people. They play a couple of games, message each other, and have a good time. Before long, the pilot gets on the speaker and announces the plane will be landing soon.
+Mike remembers playing Uno with his kids at home and decides to try a few games of UNOpen. He doesn't have anyone in mind to play with, so he decides to join a random room. He is put in a game with a few other people. They play a couple of games, message each other, and have a good time. Before long, the pilot gets on the speaker and announces the plane will be landing soon.
 
 #### User stories
 1. As a user, I want to be able to choose my own Username, and be able to create a new room myself, or join an already created room, provided I have the Room ID for that room.
