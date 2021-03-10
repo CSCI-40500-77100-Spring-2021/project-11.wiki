@@ -1,4 +1,4 @@
-### Mike, a working family man
+### Mike, a Working Family Man
 <br>
 Mike, age 45, lives in East Stroudsburg, Pennsylvania, and has a senior role in the international sales division at a major corporation. Born in nearby Willow Grove, Mike attended the Wharton School of the University of Pennsylvania, where he earned his BA in both economics and international studies, and even went on to achieve his Master of Business Administration (MBA). He’s been married to his wife, Jennifer, for 14 years, and they’ve had 2 children together: Jeremy and Katelyn, age 12 and 11 respectively.<br>
 <br>
