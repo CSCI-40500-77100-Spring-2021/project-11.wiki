@@ -15,3 +15,11 @@ Rebecca also likes to play UNOpen while she is winding down after a long day of 
 1. As a busy student, I want a game that is quick to play.;
 2. As a busy student, I want to play a game that is not super intensive.;
 3. As a busy student, I want to play a game to relieve stress. 
+
+
+
+### Scenario 2
+Rebecca is a Computer Science student and, having already done a bachelor's degree in Computer Science, has a good grasp on computer programming and systems design. 
+
+### User stories for Scenario 2
+
