@@ -19,7 +19,13 @@ Rebecca also likes to play UNOpen while she is winding down after a long day of 
 
 
 ### Scenario 2
-Rebecca is a Computer Science student and, having already done a bachelor's degree in Computer Science, has a good grasp on computer programming and systems design. 
+Rebecca is a Computer Science student and, having already done a bachelor's degree in Computer Science, has a good grasp on computer programming. She has taken surveys of some advanced classes, including Machine Learning and Data Science. She also has good fundamentals, having taken Data Structures and Algorithms classes and done quite well. She enjoys challenging herself to become a better problem solver by using leetcode.
+
+Despite this, Rebecca has very limited experience actually building a website. She has poor web design skills, and has spent limited time creating even static websites. She doesn't entirely understand the basics on how the backend and databased of a website interacts with the front end. Although she is comfortable with new syntax and she can read most of the code for basic websites, she could not reproduce them without a lot of effort.
+
+UNOpen has become a great way for Rebecca to learn how to build dynamic websites. She has cloned the github repository and has started to learn the codebase. She even has plans to implement new features and have them accepted by the UNOpen dev team. Having played the game extensively, she has her own ideas for how certain existing features could have been implemented. In addition, she has played around with the UI and is learning better front-end development.
 
 ### User stories for Scenario 2
-
+1. As a Computer Science student, Rebecca wants to build practical programming skills by reading the source code for UNOpen.
+2. As a Computer Science student, Rebecca wants to test herself by building better implementations of existing UNOpen features.
+3. As a Computer Science student, Rebecca wants to build additional features for UNOpen and have them accepted by the dev team.
