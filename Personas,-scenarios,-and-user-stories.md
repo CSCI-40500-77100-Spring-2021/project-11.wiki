@@ -14,4 +14,4 @@ Rebecca also likes to play UNOpen while she is winding down after a long day of 
 ### User stories
 1. As a busy student, I want a game that is quick to play.;
 2. As a busy student, I want to play a game that is not super intensive.;
-3. As a student, I want to play a game to relieve stress. 
+3. As a busy student, I want to play a game to relieve stress. 
